@@ -1,0 +1,16 @@
+{
+  "frontendFolder": "C:/Users/varun/Desktop/vaadin 23 spring boot template/plain-vaadin23-fixed/./frontend",
+  "themeFolder": "themes",
+  "themeResourceFolder": "C:/Users/varun/Desktop/vaadin 23 spring boot template/plain-vaadin23-fixed/./frontend/generated/jar-resources",
+  "staticOutput": "C:/Users/varun/Desktop/vaadin 23 spring boot template/plain-vaadin23-fixed/target/classes/META-INF/VAADIN/webapp/VAADIN/static",
+  "generatedFolder": "generated",
+  "statsOutput": "C:\\Users\\varun\\Desktop\\vaadin 23 spring boot template\\plain-vaadin23-fixed\\target\\classes\\META-INF\\VAADIN\\config",
+  "frontendBundleOutput": "C:\\Users\\varun\\Desktop\\vaadin 23 spring boot template\\plain-vaadin23-fixed\\target\\classes\\META-INF\\VAADIN\\webapp",
+  "jarResourcesFolder": "C:/Users/varun/Desktop/vaadin 23 spring boot template/plain-vaadin23-fixed/./frontend/generated/jar-resources",
+  "generatedFlowImportsFolder": "target/frontend",
+  "themeName": "my-theme",
+  "clientServiceWorkerSource": "C:\\Users\\varun\\Desktop\\vaadin 23 spring boot template\\plain-vaadin23-fixed\\target\\sw.ts",
+  "pwaEnabled": true,
+  "offlineEnabled": true,
+  "offlinePath": "'.'"
+}
